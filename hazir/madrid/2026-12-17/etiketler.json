@@ -1,0 +1,103 @@
+{
+ "2": [
+  {
+   "username": "salaelsol",
+   "x": 0.42,
+   "y": 0.287
+  },
+  {
+   "username": "movistararenaes",
+   "x": 0.608,
+   "y": 0.441
+  },
+  {
+   "username": "ifema_madrid",
+   "x": 0.49,
+   "y": 0.518
+  },
+  {
+   "username": "honkytonk_bar",
+   "x": 0.401,
+   "y": 0.595
+  },
+  {
+   "username": "bigmamaballroom",
+   "x": 0.446,
+   "y": 0.749
+  },
+  {
+   "username": "intrusobar",
+   "x": 0.503,
+   "y": 0.826
+  }
+ ],
+ "3": [
+  {
+   "username": "cbamadrid",
+   "x": 0.55,
+   "y": 0.287
+  },
+  {
+   "username": "cinetecamadrid",
+   "x": 0.645,
+   "y": 0.364
+  },
+  {
+   "username": "filmotecaes",
+   "x": 0.498,
+   "y": 0.441
+  },
+  {
+   "username": "centro_danza_matadero",
+   "x": 0.645,
+   "y": 0.518
+  },
+  {
+   "username": "teatroespanol_madrid",
+   "x": 0.556,
+   "y": 0.749
+  },
+  {
+   "username": "fernangomezccv",
+   "x": 0.652,
+   "y": 0.826
+  }
+ ],
+ "4": [
+  {
+   "username": "museoreinasofia",
+   "x": 0.155,
+   "y": 0.257
+  },
+  {
+   "username": "lacasaencendida",
+   "x": 0.25,
+   "y": 0.348
+  },
+  {
+   "username": "mataderomadrid",
+   "x": 0.155,
+   "y": 0.438
+  },
+  {
+   "username": "fmapfre",
+   "x": 0.155,
+   "y": 0.62
+  },
+  {
+   "username": "museothyssen",
+   "x": 0.25,
+   "y": 0.71
+  },
+  {
+   "username": "contemporaneacondeduque",
+   "x": 0.155,
+   "y": 0.801
+  },
+  {
+   "username": "maccondeduque",
+   "x": 0.25,
+   "y": 0.87
+  }
+ ]
+}

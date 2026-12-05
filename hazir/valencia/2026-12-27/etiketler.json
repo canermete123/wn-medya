@@ -1,0 +1,78 @@
+{
+ "2": [
+  {
+   "username": "16toneladas_rockclub",
+   "x": 0.44,
+   "y": 0.287
+  },
+  {
+   "username": "palaciocongresosvlc",
+   "x": 0.4,
+   "y": 0.364
+  },
+  {
+   "username": "lococlubvalencia",
+   "x": 0.407,
+   "y": 0.441
+  }
+ ],
+ "3": [
+  {
+   "username": "lafilmoteca_gvaivc",
+   "x": 0.511,
+   "y": 0.287
+  },
+  {
+   "username": "rambleta",
+   "x": 0.581,
+   "y": 0.364
+  },
+  {
+   "username": "teatretalia",
+   "x": 0.548,
+   "y": 0.672
+  },
+  {
+   "username": "mercadodetapineria",
+   "x": 0.665,
+   "y": 0.826
+  }
+ ],
+ "4": [
+  {
+   "username": "gva_ivam",
+   "x": 0.155,
+   "y": 0.257
+  },
+  {
+   "username": "gva_consorcimuseus",
+   "x": 0.25,
+   "y": 0.356
+  },
+  {
+   "username": "lanau_uv",
+   "x": 0.155,
+   "y": 0.456
+  },
+  {
+   "username": "muvim.es",
+   "x": 0.25,
+   "y": 0.533
+  },
+  {
+   "username": "caixaforum",
+   "x": 0.155,
+   "y": 0.632
+  },
+  {
+   "username": "fundacionbancaja",
+   "x": 0.25,
+   "y": 0.709
+  },
+  {
+   "username": "jardibotanicuv",
+   "x": 0.155,
+   "y": 0.808
+  }
+ ]
+}
