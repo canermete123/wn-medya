@@ -1,0 +1,113 @@
+{
+ "2": [
+  {
+   "username": "outernetglobal",
+   "x": 0.201,
+   "y": 0.287
+  },
+  {
+   "username": "unionchapeluk",
+   "x": 0.322,
+   "y": 0.363
+  },
+  {
+   "username": "mothclub",
+   "x": 0.207,
+   "y": 0.44
+  },
+  {
+   "username": "100clublondon",
+   "x": 0.335,
+   "y": 0.516
+  },
+  {
+   "username": "cafeotodalston",
+   "x": 0.24,
+   "y": 0.593
+  },
+  {
+   "username": "o2academybrix",
+   "x": 0.266,
+   "y": 0.746
+  },
+  {
+   "username": "villageunderground",
+   "x": 0.368,
+   "y": 0.823
+  },
+  {
+   "username": "troubadourlondon",
+   "x": 0.214,
+   "y": 0.899
+  }
+ ],
+ "3": [
+  {
+   "username": "swkplay",
+   "x": 0.272,
+   "y": 0.287
+  },
+  {
+   "username": "hampstead_theatre",
+   "x": 0.394,
+   "y": 0.364
+  },
+  {
+   "username": "theyardtheatre",
+   "x": 0.292,
+   "y": 0.441
+  },
+  {
+   "username": "donmarwarehouse",
+   "x": 0.387,
+   "y": 0.518
+  },
+  {
+   "username": "youngvictheatre",
+   "x": 0.246,
+   "y": 0.595
+  },
+  {
+   "username": "kilntheatre",
+   "x": 0.361,
+   "y": 0.672
+  },
+  {
+   "username": "bushtheatre",
+   "x": 0.227,
+   "y": 0.749
+  },
+  {
+   "username": "orangetreetheatre",
+   "x": 0.368,
+   "y": 0.826
+  }
+ ],
+ "4": [
+  {
+   "username": "tate",
+   "x": 0.155,
+   "y": 0.257
+  },
+  {
+   "username": "barbicancentre",
+   "x": 0.25,
+   "y": 0.356
+  },
+  {
+   "username": "thephotographersgallery",
+   "x": 0.155,
+   "y": 0.456
+  },
+  {
+   "username": "designmuseum",
+   "x": 0.155,
+   "y": 0.632
+  },
+  {
+   "username": "saatchi_gallery",
+   "x": 0.25,
+   "y": 0.709
+  }
+ ]
+}
