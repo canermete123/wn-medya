@@ -1,33 +1,33 @@
 {
  "2": [
   {
-   "username": "salaelsol",
-   "x": 0.246,
-   "y": 0.287
-  },
-  {
-   "username": "movistararenaes",
-   "x": 0.522,
-   "y": 0.364
-  },
-  {
    "username": "sala.but",
    "x": 0.401,
-   "y": 0.441
+   "y": 0.287
   },
   {
    "username": "salavillanos",
    "x": 0.355,
-   "y": 0.518
+   "y": 0.364
   },
   {
-   "username": "intrusobar",
-   "x": 0.246,
-   "y": 0.595
+   "username": "salaelsol",
+   "x": 0.42,
+   "y": 0.441
   },
   {
    "username": "wurlitzerballroom",
    "x": 0.387,
+   "y": 0.518
+  },
+  {
+   "username": "movistararenaes",
+   "x": 0.427,
+   "y": 0.595
+  },
+  {
+   "username": "intrusobar",
+   "x": 0.342,
    "y": 0.672
   }
  ],

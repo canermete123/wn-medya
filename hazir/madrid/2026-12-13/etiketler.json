@@ -1,38 +1,33 @@
 {
  "2": [
   {
-   "username": "salavillanos",
-   "x": 0.433,
+   "username": "salalariviera",
+   "x": 0.401,
    "y": 0.287
   },
   {
-   "username": "salalariviera",
-   "x": 0.401,
+   "username": "salaelsol",
+   "x": 0.516,
+   "y": 0.363
+  },
+  {
+   "username": "wurlitzerballroom",
+   "x": 0.466,
    "y": 0.44
   },
   {
-   "username": "movistararenaes",
-   "x": 0.266,
-   "y": 0.593
+   "username": "salavillanos",
+   "x": 0.529,
+   "y": 0.516
   },
   {
    "username": "palaciovistalegre",
    "x": 0.613,
-   "y": 0.67
-  },
-  {
-   "username": "vestabyfulanita",
-   "x": 0.24,
-   "y": 0.746
-  },
-  {
-   "username": "clamoreslive",
-   "x": 0.529,
    "y": 0.823
   },
   {
-   "username": "moeclubmadrid",
-   "x": 0.356,
+   "username": "movistararenaes",
+   "x": 0.266,
    "y": 0.899
   }
  ],
@@ -45,32 +40,37 @@
   {
    "username": "filmotecaes",
    "x": 0.594,
-   "y": 0.364
+   "y": 0.363
   },
   {
    "username": "mataderomadrid",
    "x": 0.55,
-   "y": 0.441
+   "y": 0.44
   },
   {
    "username": "contemporaneacondeduque",
    "x": 0.561,
-   "y": 0.518
+   "y": 0.516
   },
   {
    "username": "centro_danza_matadero",
    "x": 0.55,
-   "y": 0.595
+   "y": 0.593
   },
   {
    "username": "museoferrocarrilmadrid",
    "x": 0.524,
-   "y": 0.749
+   "y": 0.746
   },
   {
    "username": "teatroespanol_madrid",
    "x": 0.652,
-   "y": 0.826
+   "y": 0.823
+  },
+  {
+   "username": "naturaleza_encendida",
+   "x": 0.66,
+   "y": 0.899
   }
  ],
  "4": [
