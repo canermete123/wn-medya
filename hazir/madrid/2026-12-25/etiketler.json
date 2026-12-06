@@ -1,1 +1,33 @@
-{}
+{
+ "2": [
+  {
+   "username": "salaelsol",
+   "x": 0.246,
+   "y": 0.287
+  }
+ ],
+ "3": [
+  {
+   "username": "thebassementclub",
+   "x": 0.355,
+   "y": 0.518
+  },
+  {
+   "username": "cadavra.club",
+   "x": 0.22,
+   "y": 0.595
+  }
+ ],
+ "4": [
+  {
+   "username": "circoprice",
+   "x": 0.569,
+   "y": 0.287
+  },
+  {
+   "username": "naturaleza_encendida",
+   "x": 0.756,
+   "y": 0.364
+  }
+ ]
+}

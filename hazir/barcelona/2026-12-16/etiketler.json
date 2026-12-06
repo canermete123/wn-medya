@@ -1,29 +1,39 @@
 {
  "2": [
   {
-   "username": "sala_apolo",
-   "x": 0.509,
-   "y": 0.396
+   "username": "parallel62bcn",
+   "x": 0.427,
+   "y": 0.287
   },
   {
    "username": "lanaubcn",
    "x": 0.214,
-   "y": 0.473
+   "y": 0.441
+  },
+  {
+   "username": "sala_apolo",
+   "x": 0.509,
+   "y": 0.55
+  },
+  {
+   "username": "deskomunalcoop",
+   "x": 0.433,
+   "y": 0.627
+  },
+  {
+   "username": "moog_barcelona",
+   "x": 0.496,
+   "y": 0.704
   },
   {
    "username": "salavol",
    "x": 0.227,
-   "y": 0.627
-  },
-  {
-   "username": "palaumusicacat",
-   "x": 0.658,
-   "y": 0.704
-  },
-  {
-   "username": "robadors23",
-   "x": 0.42,
    "y": 0.781
+  },
+  {
+   "username": "tallerdemusics",
+   "x": 0.516,
+   "y": 0.859
   }
  ],
  "3": [

@@ -1,29 +1,56 @@
 {
  "2": [
   {
-   "username": "cadavra.club",
-   "x": 0.44,
+   "username": "salaelsol",
+   "x": 0.42,
    "y": 0.287
   },
   {
-   "username": "funhousemusicbar",
-   "x": 0.503,
-   "y": 0.364
-  },
-  {
    "username": "wurlitzerballroom",
-   "x": 0.292,
-   "y": 0.441
+   "x": 0.387,
+   "y": 0.364
   },
   {
    "username": "cafeberlinmadrid",
    "x": 0.246,
-   "y": 0.627
+   "y": 0.441
+  },
+  {
+   "username": "cadavra.club",
+   "x": 0.535,
+   "y": 0.518
+  },
+  {
+   "username": "funhousemusicbar",
+   "x": 0.233,
+   "y": 0.595
   },
   {
    "username": "movistararenaes",
    "x": 0.414,
-   "y": 0.781
+   "y": 0.749
+  }
+ ],
+ "3": [
+  {
+   "username": "salavillanos",
+   "x": 0.542,
+   "y": 0.363
+  },
+  {
+   "username": "cadavra.club",
+   "x": 0.516,
+   "y": 0.516
+  },
+  {
+   "username": "goyasocialclub",
+   "x": 0.561,
+   "y": 0.67
+  },
+  {
+   "username": "sirocosala",
+   "x": 0.509,
+   "y": 0.823
   }
  ],
  "4": [
@@ -35,22 +62,27 @@
   {
    "username": "cbamadrid",
    "x": 0.55,
-   "y": 0.441
+   "y": 0.44
   },
   {
    "username": "filmotecaes",
    "x": 0.594,
-   "y": 0.518
+   "y": 0.516
   },
   {
    "username": "centro_danza_matadero",
    "x": 0.55,
-   "y": 0.595
+   "y": 0.593
   },
   {
    "username": "teatroespanol_madrid",
    "x": 0.652,
-   "y": 0.826
+   "y": 0.823
+  },
+  {
+   "username": "naturaleza_encendida",
+   "x": 0.66,
+   "y": 0.899
   }
  ],
  "5": [

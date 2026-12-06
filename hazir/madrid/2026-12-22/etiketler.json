@@ -1,19 +1,34 @@
 {
  "2": [
   {
-   "username": "moeclubmadrid",
-   "x": 0.356,
+   "username": "salaelsol",
+   "x": 0.42,
    "y": 0.287
   },
   {
-   "username": "bigmamaballroom",
-   "x": 0.555,
+   "username": "movistararenaes",
+   "x": 0.522,
    "y": 0.364
+  },
+  {
+   "username": "salavillanos",
+   "x": 0.459,
+   "y": 0.441
+  },
+  {
+   "username": "bigmamaballroom",
+   "x": 0.459,
+   "y": 0.595
+  },
+  {
+   "username": "moeclubmadrid",
+   "x": 0.451,
+   "y": 0.672
   },
   {
    "username": "intrusobar",
    "x": 0.407,
-   "y": 0.441
+   "y": 0.749
   }
  ],
  "3": [
@@ -25,22 +40,27 @@
   {
    "username": "filmotecaes",
    "x": 0.594,
-   "y": 0.364
+   "y": 0.363
   },
   {
    "username": "centro_danza_matadero",
    "x": 0.55,
-   "y": 0.441
+   "y": 0.44
   },
   {
    "username": "teatroespanol_madrid",
    "x": 0.652,
-   "y": 0.672
+   "y": 0.67
   },
   {
    "username": "fernangomezccv",
    "x": 0.556,
-   "y": 0.749
+   "y": 0.746
+  },
+  {
+   "username": "naturaleza_encendida",
+   "x": 0.66,
+   "y": 0.899
   }
  ],
  "4": [

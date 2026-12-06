@@ -11,14 +11,24 @@
    "y": 0.364
   },
   {
-   "username": "moeclubmadrid",
-   "x": 0.451,
+   "username": "movistararenaes",
+   "x": 0.427,
+   "y": 0.441
+  },
+  {
+   "username": "mobydickclub",
+   "x": 0.49,
    "y": 0.518
   },
   {
+   "username": "moeclubmadrid",
+   "x": 0.356,
+   "y": 0.749
+  },
+  {
    "username": "intrusobar",
-   "x": 0.407,
-   "y": 0.595
+   "x": 0.503,
+   "y": 0.826
   }
  ],
  "3": [
@@ -30,22 +40,27 @@
   {
    "username": "filmotecaes",
    "x": 0.594,
-   "y": 0.364
+   "y": 0.363
   },
   {
    "username": "centro_danza_matadero",
    "x": 0.55,
-   "y": 0.441
+   "y": 0.44
   },
   {
    "username": "teatroespanol_madrid",
    "x": 0.652,
-   "y": 0.672
+   "y": 0.67
   },
   {
    "username": "fernangomezccv",
    "x": 0.556,
-   "y": 0.749
+   "y": 0.746
+  },
+  {
+   "username": "circoprice",
+   "x": 0.569,
+   "y": 0.899
   }
  ],
  "4": [

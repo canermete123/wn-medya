@@ -21,6 +21,11 @@
    "y": 0.55
   },
   {
+   "username": "deskomunalcoop",
+   "x": 0.259,
+   "y": 0.627
+  },
+  {
    "username": "salavol",
    "x": 0.322,
    "y": 0.704
@@ -29,32 +34,32 @@
    "username": "palaumusicacat",
    "x": 0.524,
    "y": 0.781
+  },
+  {
+   "username": "moog_barcelona",
+   "x": 0.561,
+   "y": 0.859
   }
  ],
  "3": [
   {
    "username": "filmotecacat",
-   "x": 0.595,
-   "y": 0.287
+   "x": 0.691,
+   "y": 0.363
   },
   {
    "username": "basilicasagradafamilia",
-   "x": 0.671,
-   "y": 0.67
-  },
-  {
-   "username": "santpaubcn",
-   "x": 0.621,
+   "x": 0.576,
    "y": 0.746
   },
   {
-   "username": "portdebarcelona",
-   "x": 0.645,
+   "username": "santpaubcn",
+   "x": 0.717,
    "y": 0.823
   },
   {
-   "username": "teatrenacional",
-   "x": 0.556,
+   "username": "portdebarcelona",
+   "x": 0.55,
    "y": 0.899
   }
  ],

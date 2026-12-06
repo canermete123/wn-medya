@@ -8,48 +8,53 @@
   {
    "username": "palausantjordi",
    "x": 0.535,
-   "y": 0.364
+   "y": 0.363
   },
   {
    "username": "auditoribcn",
    "x": 0.453,
-   "y": 0.441
+   "y": 0.44
+  },
+  {
+   "username": "moog_barcelona",
+   "x": 0.466,
+   "y": 0.593
+  },
+  {
+   "username": "jamboreelivemusic",
+   "x": 0.419,
+   "y": 0.67
   },
   {
    "username": "marulacafe",
    "x": 0.503,
-   "y": 0.672
+   "y": 0.823
   },
   {
    "username": "harlemjazzclub",
    "x": 0.44,
-   "y": 0.749
+   "y": 0.899
   }
  ],
  "3": [
   {
    "username": "filmotecacat",
-   "x": 0.595,
-   "y": 0.287
+   "x": 0.691,
+   "y": 0.363
+  },
+  {
+   "username": "teatreapolo",
+   "x": 0.44,
+   "y": 0.44
   },
   {
    "username": "basilicasagradafamilia",
    "x": 0.671,
-   "y": 0.67
+   "y": 0.823
   },
   {
    "username": "santpaubcn",
    "x": 0.621,
-   "y": 0.746
-  },
-  {
-   "username": "portdebarcelona",
-   "x": 0.645,
-   "y": 0.823
-  },
-  {
-   "username": "teatreromea",
-   "x": 0.453,
    "y": 0.899
   }
  ],

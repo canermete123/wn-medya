@@ -7,49 +7,64 @@
   },
   {
    "username": "palaumusicacat",
-   "x": 0.524,
-   "y": 0.441
+   "x": 0.619,
+   "y": 0.363
+  },
+  {
+   "username": "palausantjordi",
+   "x": 0.446,
+   "y": 0.44
+  },
+  {
+   "username": "moog_barcelona",
+   "x": 0.466,
+   "y": 0.593
   },
   {
    "username": "velvet_room_bcn",
    "x": 0.516,
-   "y": 0.518
+   "y": 0.67
+  },
+  {
+   "username": "jamboreelivemusic",
+   "x": 0.323,
+   "y": 0.746
+  },
+  {
+   "username": "teatrepoliorama",
+   "x": 0.6,
+   "y": 0.823
   },
   {
    "username": "marulacafe",
    "x": 0.407,
-   "y": 0.595
+   "y": 0.899
   }
  ],
  "3": [
   {
+   "username": "liceu_opera_barcelona",
+   "x": 0.498,
+   "y": 0.287
+  },
+  {
    "username": "filmotecacat",
    "x": 0.595,
-   "y": 0.287
+   "y": 0.44
   },
   {
    "username": "santpaubcn",
    "x": 0.621,
-   "y": 0.593
+   "y": 0.746
   },
   {
    "username": "portdebarcelona",
    "x": 0.645,
-   "y": 0.67
+   "y": 0.823
   },
   {
    "username": "teatrenacional",
    "x": 0.556,
-   "y": 0.746
-  },
-  {
-   "username": "la_villarroel",
-   "x": 0.555,
-   "y": 0.823
-  },
-  {
-   "username": "teatreromea",
-   "x": 0.453,
    "y": 0.899
   }
  ],

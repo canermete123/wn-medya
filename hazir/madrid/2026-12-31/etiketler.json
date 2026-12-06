@@ -1,1 +1,36 @@
-{}
+{
+ "2": [
+  {
+   "username": "cadavra.club",
+   "x": 0.581,
+   "y": 0.364
+  },
+  {
+   "username": "mondo_disko",
+   "x": 0.446,
+   "y": 0.441
+  },
+  {
+   "username": "salavillanos",
+   "x": 0.355,
+   "y": 0.518
+  },
+  {
+   "username": "cafeberlinmadrid",
+   "x": 0.246,
+   "y": 0.595
+  },
+  {
+   "username": "honkytonk_bar",
+   "x": 0.496,
+   "y": 0.826
+  }
+ ],
+ "3": [
+  {
+   "username": "circoprice",
+   "x": 0.569,
+   "y": 0.441
+  }
+ ]
+}

@@ -1,13 +1,23 @@
 {
  "2": [
   {
+   "username": "elpumarejo",
+   "x": 0.524,
+   "y": 0.287
+  },
+  {
    "username": "lanaubcn",
    "x": 0.231,
    "y": 0.363
   },
   {
    "username": "razzmatazzclubs",
-   "x": 0.522,
+   "x": 0.427,
+   "y": 0.44
+  },
+  {
+   "username": "deskomunalcoop",
+   "x": 0.451,
    "y": 0.516
   },
   {
@@ -17,17 +27,12 @@
   },
   {
    "username": "sidecar.club",
-   "x": 0.22,
-   "y": 0.746
-  },
-  {
-   "username": "salavol",
-   "x": 0.322,
+   "x": 0.316,
    "y": 0.823
   },
   {
-   "username": "marulacafe",
-   "x": 0.407,
+   "username": "moog_barcelona",
+   "x": 0.401,
    "y": 0.899
   }
  ],
