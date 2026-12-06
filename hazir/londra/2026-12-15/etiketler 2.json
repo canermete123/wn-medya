@@ -1,0 +1,108 @@
+{
+ "2": [
+  {
+   "username": "roundhouseldn",
+   "x": 0.214,
+   "y": 0.287
+  },
+  {
+   "username": "100clublondon",
+   "x": 0.296,
+   "y": 0.364
+  },
+  {
+   "username": "mothclub",
+   "x": 0.303,
+   "y": 0.518
+  },
+  {
+   "username": "thejazzcafe",
+   "x": 0.207,
+   "y": 0.595
+  },
+  {
+   "username": "shacklewellarms",
+   "x": 0.253,
+   "y": 0.749
+  }
+ ],
+ "3": [
+  {
+   "username": "swkplay",
+   "x": 0.272,
+   "y": 0.287
+  },
+  {
+   "username": "almeida_theatre",
+   "x": 0.329,
+   "y": 0.364
+  },
+  {
+   "username": "royalcourttheatre",
+   "x": 0.259,
+   "y": 0.441
+  },
+  {
+   "username": "barbicancentre",
+   "x": 0.387,
+   "y": 0.518
+  },
+  {
+   "username": "arcolatheatre",
+   "x": 0.335,
+   "y": 0.672
+  },
+  {
+   "username": "hampstead_theatre",
+   "x": 0.298,
+   "y": 0.749
+  },
+  {
+   "username": "bushtheatre",
+   "x": 0.361,
+   "y": 0.826
+  }
+ ],
+ "4": [
+  {
+   "username": "hayward.gallery",
+   "x": 0.155,
+   "y": 0.257
+  },
+  {
+   "username": "tate",
+   "x": 0.25,
+   "y": 0.334
+  },
+  {
+   "username": "serpentineuk",
+   "x": 0.155,
+   "y": 0.433
+  },
+  {
+   "username": "whitechapelgallery",
+   "x": 0.25,
+   "y": 0.533
+  },
+  {
+   "username": "barbicancentre",
+   "x": 0.155,
+   "y": 0.61
+  },
+  {
+   "username": "southlondongallery",
+   "x": 0.25,
+   "y": 0.709
+  },
+  {
+   "username": "victoriamirogallery",
+   "x": 0.155,
+   "y": 0.786
+  },
+  {
+   "username": "pacegallery",
+   "x": 0.25,
+   "y": 0.863
+  }
+ ]
+}
