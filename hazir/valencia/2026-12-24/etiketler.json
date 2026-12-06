@@ -3,19 +3,29 @@
   {
    "username": "blacknoteclub",
    "x": 0.401,
-   "y": 0.287
+   "y": 0.441
   }
  ],
  "3": [
   {
    "username": "mercadodetapineria",
-   "x": 0.665,
+   "x": 0.704,
    "y": 0.364
   },
   {
    "username": "ajuntamentvlc",
    "x": 0.608,
    "y": 0.441
+  },
+  {
+   "username": "mercadocolonvlc",
+   "x": 0.678,
+   "y": 0.518
+  },
+  {
+   "username": "mercadocentralvalencia",
+   "x": 0.576,
+   "y": 0.595
   }
  ],
  "4": [
@@ -35,29 +45,29 @@
    "y": 0.451
   },
   {
-   "username": "luisadelantadovlc",
+   "username": "muvim.es",
    "x": 0.25,
    "y": 0.526
   },
   {
-   "username": "galeriashiras",
-   "x": 0.155,
-   "y": 0.601
-  },
-  {
-   "username": "muvim.es",
-   "x": 0.25,
-   "y": 0.676
-  },
-  {
    "username": "caixaforum",
    "x": 0.155,
-   "y": 0.773
+   "y": 0.623
   },
   {
    "username": "fundacionbancaja",
    "x": 0.25,
-   "y": 0.847
+   "y": 0.698
+  },
+  {
+   "username": "jardibotanicuv",
+   "x": 0.155,
+   "y": 0.795
+  },
+  {
+   "username": "luisadelantadovlc",
+   "x": 0.25,
+   "y": 0.87
   }
  ]
 }

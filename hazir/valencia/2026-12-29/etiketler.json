@@ -1,41 +1,46 @@
 {
  "2": [
   {
-   "username": "16toneladas_rockclub",
-   "x": 0.414,
+   "username": "radio_city_valencia",
+   "x": 0.466,
    "y": 0.287
   },
   {
-   "username": "palaumusicavlc",
-   "x": 0.387,
+   "username": "16toneladas_rockclub",
+   "x": 0.509,
    "y": 0.364
   },
   {
    "username": "palaciocongresosvlc",
    "x": 0.479,
    "y": 0.441
+  },
+  {
+   "username": "palaumusicavlc",
+   "x": 0.387,
+   "y": 0.518
   }
  ],
  "3": [
   {
    "username": "lafilmoteca_gvaivc",
-   "x": 0.498,
-   "y": 0.287
+   "x": 0.594,
+   "y": 0.363
   },
   {
    "username": "rambleta",
-   "x": 0.581,
-   "y": 0.364
+   "x": 0.485,
+   "y": 0.44
   },
   {
    "username": "teatretalia",
-   "x": 0.44,
-   "y": 0.595
+   "x": 0.535,
+   "y": 0.67
   },
   {
    "username": "mercadodetapineria",
-   "x": 0.569,
-   "y": 0.749
+   "x": 0.704,
+   "y": 0.823
   }
  ],
  "4": [
@@ -55,29 +60,29 @@
    "y": 0.451
   },
   {
-   "username": "luisadelantadovlc",
+   "username": "muvim.es",
    "x": 0.25,
    "y": 0.526
   },
   {
-   "username": "galeriashiras",
-   "x": 0.155,
-   "y": 0.601
-  },
-  {
-   "username": "muvim.es",
-   "x": 0.25,
-   "y": 0.676
-  },
-  {
    "username": "caixaforum",
    "x": 0.155,
-   "y": 0.773
+   "y": 0.623
   },
   {
    "username": "fundacionbancaja",
    "x": 0.25,
-   "y": 0.847
+   "y": 0.698
+  },
+  {
+   "username": "jardibotanicuv",
+   "x": 0.155,
+   "y": 0.795
+  },
+  {
+   "username": "luisadelantadovlc",
+   "x": 0.25,
+   "y": 0.87
   }
  ]
 }

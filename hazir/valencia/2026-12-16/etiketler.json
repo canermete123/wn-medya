@@ -16,14 +16,19 @@
    "y": 0.518
   },
   {
-   "username": "palaumusicavlc",
-   "x": 0.505,
+   "username": "radio_city_valencia",
+   "x": 0.24,
    "y": 0.595
+  },
+  {
+   "username": "palaumusicavlc",
+   "x": 0.6,
+   "y": 0.672
   },
   {
    "username": "blacknoteclub",
    "x": 0.496,
-   "y": 0.672
+   "y": 0.826
   }
  ],
  "3": [
@@ -65,29 +70,29 @@
    "y": 0.451
   },
   {
-   "username": "luisadelantadovlc",
+   "username": "muvim.es",
    "x": 0.25,
    "y": 0.526
   },
   {
-   "username": "galeriashiras",
-   "x": 0.155,
-   "y": 0.601
-  },
-  {
-   "username": "muvim.es",
-   "x": 0.25,
-   "y": 0.676
-  },
-  {
    "username": "caixaforum",
    "x": 0.155,
-   "y": 0.773
+   "y": 0.623
   },
   {
    "username": "fundacionbancaja",
    "x": 0.25,
-   "y": 0.847
+   "y": 0.698
+  },
+  {
+   "username": "jardibotanicuv",
+   "x": 0.155,
+   "y": 0.795
+  },
+  {
+   "username": "luisadelantadovlc",
+   "x": 0.25,
+   "y": 0.87
   }
  ]
 }

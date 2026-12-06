@@ -6,51 +6,56 @@
    "y": 0.287
   },
   {
-   "username": "gva_consorcimuseus",
-   "x": 0.374,
+   "username": "palaciocongresosvlc",
+   "x": 0.4,
    "y": 0.364
   },
   {
-   "username": "palaciocongresosvlc",
-   "x": 0.305,
+   "username": "gva_consorcimuseus",
+   "x": 0.279,
    "y": 0.441
   }
  ],
  "3": [
   {
    "username": "rambleta",
-   "x": 0.485,
-   "y": 0.287
+   "x": 0.581,
+   "y": 0.363
   },
   {
    "username": "mercadodetapineria",
-   "x": 0.665,
-   "y": 0.518
+   "x": 0.608,
+   "y": 0.593
   },
   {
    "username": "ajuntamentvlc",
-   "x": 0.608,
-   "y": 0.595
+   "x": 0.704,
+   "y": 0.67
+  },
+  {
+   "username": "mercadocolonvlc",
+   "x": 0.678,
+   "y": 0.823
   }
  ],
  "4": [
   {
-   "username": "luisadelantadovlc",
+   "username": "caixaforum",
    "x": 0.155,
    "y": 0.257
   },
   {
-   "username": "galeriashiras",
+   "username": "jardibotanicuv",
    "x": 0.25,
    "y": 0.334
   },
   {
-   "username": "caixaforum",
+   "username": "luisadelantadovlc",
    "x": 0.155,
    "y": 0.411
   },
   {
-   "username": "jardibotanicuv",
+   "username": "galeriashiras",
    "x": 0.25,
    "y": 0.488
   }
