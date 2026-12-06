@@ -1,0 +1,108 @@
+{
+ "2": [
+  {
+   "username": "sala_apolo",
+   "x": 0.427,
+   "y": 0.287
+  },
+  {
+   "username": "marulacafe",
+   "x": 0.503,
+   "y": 0.364
+  },
+  {
+   "username": "luzdegasbcn",
+   "x": 0.414,
+   "y": 0.441
+  },
+  {
+   "username": "palaumusicacat",
+   "x": 0.632,
+   "y": 0.518
+  },
+  {
+   "username": "harlemjazzclub",
+   "x": 0.548,
+   "y": 0.672
+  },
+  {
+   "username": "velvet_room_bcn",
+   "x": 0.407,
+   "y": 0.749
+  }
+ ],
+ "3": [
+  {
+   "username": "filmotecacat",
+   "x": 0.595,
+   "y": 0.287
+  },
+  {
+   "username": "santpaubcn",
+   "x": 0.717,
+   "y": 0.518
+  },
+  {
+   "username": "portdebarcelona",
+   "x": 0.55,
+   "y": 0.595
+  },
+  {
+   "username": "teatrenacional",
+   "x": 0.652,
+   "y": 0.672
+  },
+  {
+   "username": "la_villarroel",
+   "x": 0.55,
+   "y": 0.749
+  }
+ ],
+ "4": [
+  {
+   "username": "macba_barcelona",
+   "x": 0.155,
+   "y": 0.257
+  },
+  {
+   "username": "lapedrera_barcelona",
+   "x": 0.25,
+   "y": 0.353
+  },
+  {
+   "username": "cccb_barcelona",
+   "x": 0.155,
+   "y": 0.427
+  },
+  {
+   "username": "fundaciomiro",
+   "x": 0.25,
+   "y": 0.501
+  },
+  {
+   "username": "fmapfre",
+   "x": 0.155,
+   "y": 0.574
+  },
+  {
+   "username": "lavirreinaci",
+   "x": 0.25,
+   "y": 0.648
+  },
+  {
+   "username": "lafabra.centredart",
+   "x": 0.155,
+   "y": 0.722
+  },
+  {
+   "username": "centredartssantamonica",
+   "x": 0.25,
+   "y": 0.796
+  },
+  {
+   "username": "fotocolectania",
+   "x": 0.155,
+   "y": 0.87
+  }
+ ]
+}

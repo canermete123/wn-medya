@@ -1,0 +1,88 @@
+{
+ "2": [
+  {
+   "username": "lanaubcn",
+   "x": 0.388,
+   "y": 0.287
+  },
+  {
+   "username": "auditoribcn",
+   "x": 0.548,
+   "y": 0.364
+  },
+  {
+   "username": "palaumusicacat",
+   "x": 0.563,
+   "y": 0.441
+  },
+  {
+   "username": "tallerdemusics",
+   "x": 0.516,
+   "y": 0.518
+  },
+  {
+   "username": "jamboreelivemusic",
+   "x": 0.388,
+   "y": 0.595
+  },
+  {
+   "username": "robadors23",
+   "x": 0.516,
+   "y": 0.672
+  },
+  {
+   "username": "marulacafe",
+   "x": 0.407,
+   "y": 0.749
+  }
+ ],
+ "3": [
+  {
+   "username": "cccb_barcelona",
+   "x": 0.401,
+   "y": 0.287
+  },
+  {
+   "username": "basilicasagradafamilia",
+   "x": 0.576,
+   "y": 0.441
+  },
+  {
+   "username": "santpaubcn",
+   "x": 0.621,
+   "y": 0.595
+  },
+  {
+   "username": "portdebarcelona",
+   "x": 0.645,
+   "y": 0.672
+  }
+ ],
+ "4": [
+  {
+   "username": "macba_barcelona",
+   "x": 0.155,
+   "y": 0.257
+  },
+  {
+   "username": "lapedrera_barcelona",
+   "x": 0.25,
+   "y": 0.356
+  },
+  {
+   "username": "palau_martorell",
+   "x": 0.25,
+   "y": 0.533
+  },
+  {
+   "username": "palaurobertcat",
+   "x": 0.25,
+   "y": 0.687
+  },
+  {
+   "username": "casabatllo",
+   "x": 0.155,
+   "y": 0.764
+  }
+ ]
+}
