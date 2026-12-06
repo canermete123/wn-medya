@@ -1,81 +1,86 @@
 {
  "2": [
   {
-   "username": "o2sbe",
-   "x": 0.311,
+   "username": "unionchapeluk",
+   "x": 0.266,
    "y": 0.287
   },
   {
-   "username": "unionchapeluk",
-   "x": 0.361,
+   "username": "o2sbe",
+   "x": 0.406,
    "y": 0.363
   },
   {
-   "username": "bluenotelondon",
-   "x": 0.253,
+   "username": "theo2london",
+   "x": 0.188,
    "y": 0.44
   },
   {
-   "username": "bushhallmusic",
+   "username": "thejazzcafe",
    "x": 0.303,
    "y": 0.516
   },
   {
-   "username": "thejazzcafe",
-   "x": 0.207,
+   "username": "bluenotelondon",
+   "x": 0.253,
    "y": 0.593
+  },
+  {
+   "username": "ivyhousenunhead",
+   "x": 0.329,
+   "y": 0.67
+  },
+  {
+   "username": "bushhallmusic",
+   "x": 0.207,
+   "y": 0.746
   },
   {
    "username": "electricballroomcamden",
    "x": 0.355,
-   "y": 0.67
-  },
-  {
-   "username": "islington_ah",
-   "x": 0.298,
-   "y": 0.746
-  },
-  {
-   "username": "100clublondon",
-   "x": 0.335,
    "y": 0.823
   },
   {
-   "username": "o2forumktown",
-   "x": 0.285,
+   "username": "cadoganhall",
+   "x": 0.227,
    "y": 0.899
   }
  ],
  "3": [
   {
-   "username": "thejazzcafe",
-   "x": 0.259,
+   "username": "phonoxlondon",
+   "x": 0.201,
    "y": 0.287
   },
   {
-   "username": "electricbrixtonofficial",
-   "x": 0.348,
+   "username": "altar_east",
+   "x": 0.277,
    "y": 0.364
   },
   {
-   "username": "colourfactorylondon",
-   "x": 0.253,
+   "username": "palaisldn",
+   "x": 0.201,
    "y": 0.441
   },
   {
-   "username": "cafeotodalston",
-   "x": 0.24,
+   "username": "kokocamden",
+   "x": 0.283,
+   "y": 0.518
+  },
+  {
+   "username": "villageunderground",
+   "x": 0.285,
    "y": 0.595
   },
   {
-   "username": "roundhouseldn",
-   "x": 0.309,
+   "username": "fold.ldn",
+   "x": 0.283,
    "y": 0.672
   },
   {
-   "username": "shacklewellarms",
-   "x": 0.266,
-   "y": 0.749
+   "username": "fabriclondonofficial",
+   "x": 0.296,
+   "y": 0.826
   }
  ],
  "4": [
@@ -86,7 +91,7 @@
   },
   {
    "username": "arcolatheatre",
-   "x": 0.335,
+   "x": 0.374,
    "y": 0.364
   },
   {
@@ -95,23 +100,23 @@
    "y": 0.441
   },
   {
-   "username": "barbicancentre",
-   "x": 0.387,
-   "y": 0.518
-  },
-  {
-   "username": "bushtheatre",
-   "x": 0.227,
+   "username": "hampstead_theatre",
+   "x": 0.298,
    "y": 0.595
   },
   {
-   "username": "hampstead_theatre",
-   "x": 0.298,
-   "y": 0.749
+   "username": "bushtheatre",
+   "x": 0.361,
+   "y": 0.672
   },
   {
    "username": "youngvictheatre",
-   "x": 0.342,
+   "x": 0.246,
+   "y": 0.749
+  },
+  {
+   "username": "theyardtheatre",
+   "x": 0.387,
    "y": 0.826
   }
  ],

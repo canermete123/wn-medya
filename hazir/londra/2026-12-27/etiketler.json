@@ -1,31 +1,51 @@
 {
  "2": [
   {
-   "username": "barbicancentre",
-   "x": 0.246,
+   "username": "bluenotelondon",
+   "x": 0.253,
    "y": 0.287
   },
   {
-   "username": "bluenotelondon",
-   "x": 0.348,
+   "username": "barbicancentre",
+   "x": 0.342,
    "y": 0.364
+  },
+  {
+   "username": "thejazzcafe",
+   "x": 0.207,
+   "y": 0.441
   }
  ],
  "3": [
   {
-   "username": "kokocamden",
-   "x": 0.188,
+   "username": "fabriclondonofficial",
+   "x": 0.201,
    "y": 0.287
   },
   {
-   "username": "e1ldn",
-   "x": 0.257,
+   "username": "kokocamden",
+   "x": 0.283,
    "y": 0.364
   },
   {
-   "username": "ministryofsoundclub",
-   "x": 0.272,
+   "username": "xoyoldn",
+   "x": 0.188,
    "y": 0.441
+  },
+  {
+   "username": "fold.ldn",
+   "x": 0.283,
+   "y": 0.518
+  },
+  {
+   "username": "e1ldn",
+   "x": 0.162,
+   "y": 0.595
+  },
+  {
+   "username": "ministryofsoundclub",
+   "x": 0.368,
+   "y": 0.672
   }
  ],
  "4": [
@@ -37,32 +57,22 @@
   {
    "username": "tate",
    "x": 0.25,
-   "y": 0.332
-  },
-  {
-   "username": "serpentineuk",
-   "x": 0.155,
-   "y": 0.429
-  },
-  {
-   "username": "whitechapelgallery",
-   "x": 0.25,
-   "y": 0.526
+   "y": 0.334
   },
   {
    "username": "barbicancentre",
    "x": 0.155,
-   "y": 0.601
+   "y": 0.433
   },
   {
-   "username": "southlondongallery",
-   "x": 0.25,
-   "y": 0.698
-  },
-  {
-   "username": "thephotographersgallery",
+   "username": "designmuseum",
    "x": 0.155,
-   "y": 0.773
+   "y": 0.61
+  },
+  {
+   "username": "saatchi_gallery",
+   "x": 0.155,
+   "y": 0.786
   }
  ]
 }

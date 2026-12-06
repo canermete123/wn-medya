@@ -2,49 +2,54 @@
  "2": [
   {
    "username": "unionchapeluk",
-   "x": 0.266,
+   "x": 0.227,
    "y": 0.287
   },
   {
    "username": "bluenotelondon",
    "x": 0.348,
    "y": 0.364
+  },
+  {
+   "username": "worldheartbeat",
+   "x": 0.348,
+   "y": 0.672
   }
  ],
  "3": [
   {
-   "username": "bushtheatre",
-   "x": 0.227,
+   "username": "almeida_theatre",
+   "x": 0.233,
    "y": 0.287
   },
   {
-   "username": "orangetreetheatre",
-   "x": 0.368,
+   "username": "bushtheatre",
+   "x": 0.322,
    "y": 0.364
-  },
-  {
-   "username": "barbicancentre",
-   "x": 0.292,
-   "y": 0.441
   },
   {
    "username": "hampstead_theatre",
    "x": 0.298,
-   "y": 0.595
+   "y": 0.441
   },
   {
    "username": "youngvictheatre",
-   "x": 0.342,
+   "x": 0.246,
+   "y": 0.595
+  },
+  {
+   "username": "theyardtheatre",
+   "x": 0.387,
    "y": 0.672
   },
   {
-   "username": "almeida_theatre",
-   "x": 0.233,
+   "username": "orangetreetheatre",
+   "x": 0.272,
    "y": 0.749
   },
   {
    "username": "royalcourttheatre",
-   "x": 0.316,
+   "x": 0.355,
    "y": 0.826
   }
  ],

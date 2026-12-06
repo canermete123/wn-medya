@@ -2,24 +2,24 @@
  "2": [
   {
    "username": "bluenotelondon",
-   "x": 0.348,
-   "y": 0.364
+   "x": 0.253,
+   "y": 0.287
   }
  ],
  "3": [
   {
-   "username": "ovoarena",
-   "x": 0.272,
+   "username": "fabriclondonofficial",
+   "x": 0.201,
    "y": 0.287
   },
   {
-   "username": "fold.ldn",
-   "x": 0.283,
+   "username": "phonoxlondon",
+   "x": 0.296,
    "y": 0.364
   },
   {
-   "username": "colourfactorylondon",
-   "x": 0.253,
+   "username": "ovoarena",
+   "x": 0.259,
    "y": 0.441
   },
   {
@@ -28,22 +28,39 @@
    "y": 0.518
   },
   {
-   "username": "ministryofsoundclub",
-   "x": 0.272,
+   "username": "fold.ldn",
+   "x": 0.188,
    "y": 0.595
   },
   {
-   "username": "e1ldn",
-   "x": 0.257,
+   "username": "colourfactorylondon",
+   "x": 0.348,
    "y": 0.672
   },
   {
-   "username": "troxylondon",
-   "x": 0.181,
-   "y": 0.749
+   "username": "kokocamden",
+   "x": 0.283,
+   "y": 0.826
   }
  ],
  "4": [
+  {
+   "username": "donmarwarehouse",
+   "x": 0.292,
+   "y": 0.287
+  },
+  {
+   "username": "kilntheatre",
+   "x": 0.361,
+   "y": 0.364
+  },
+  {
+   "username": "hampstead_theatre",
+   "x": 0.298,
+   "y": 0.441
+  }
+ ],
+ "5": [
   {
    "username": "hayward.gallery",
    "x": 0.155,
@@ -52,27 +69,27 @@
   {
    "username": "tate",
    "x": 0.25,
-   "y": 0.329
+   "y": 0.332
   },
   {
    "username": "serpentineuk",
    "x": 0.155,
-   "y": 0.423
-  },
-  {
-   "username": "whitechapelgallery",
-   "x": 0.25,
-   "y": 0.516
+   "y": 0.429
   },
   {
    "username": "barbicancentre",
-   "x": 0.155,
-   "y": 0.588
+   "x": 0.25,
+   "y": 0.526
   },
   {
-   "username": "thephotographersgallery",
+   "username": "designmuseum",
    "x": 0.25,
-   "y": 0.682
+   "y": 0.698
+  },
+  {
+   "username": "saatchi_gallery",
+   "x": 0.25,
+   "y": 0.87
   }
  ]
 }

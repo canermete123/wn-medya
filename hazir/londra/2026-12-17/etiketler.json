@@ -11,33 +11,28 @@
    "y": 0.363
   },
   {
-   "username": "roundhouseldn",
-   "x": 0.214,
-   "y": 0.44
-  },
-  {
-   "username": "barbicancentre",
-   "x": 0.342,
+   "username": "kokocamden",
+   "x": 0.27,
    "y": 0.516
   },
   {
-   "username": "kokocamden",
-   "x": 0.27,
-   "y": 0.67
+   "username": "altar_east",
+   "x": 0.181,
+   "y": 0.593
   },
   {
-   "username": "mothclub",
-   "x": 0.246,
+   "username": "roundhouseldn",
+   "x": 0.214,
    "y": 0.746
   },
   {
-   "username": "thejazzcafe",
-   "x": 0.303,
+   "username": "bluenotelondon",
+   "x": 0.348,
    "y": 0.823
   },
   {
-   "username": "bluenotelondon",
-   "x": 0.253,
+   "username": "barbicancentre",
+   "x": 0.246,
    "y": 0.899
   }
  ],
@@ -48,8 +43,8 @@
    "y": 0.287
   },
   {
-   "username": "arcolatheatre",
-   "x": 0.335,
+   "username": "hampstead_theatre",
+   "x": 0.394,
    "y": 0.364
   },
   {
@@ -58,23 +53,28 @@
    "y": 0.441
   },
   {
-   "username": "barbicancentre",
-   "x": 0.387,
+   "username": "bushtheatre",
+   "x": 0.361,
    "y": 0.518
   },
   {
-   "username": "bushtheatre",
-   "x": 0.227,
+   "username": "arcolatheatre",
+   "x": 0.24,
    "y": 0.595
-  },
-  {
-   "username": "hampstead_theatre",
-   "x": 0.298,
-   "y": 0.749
   },
   {
    "username": "youngvictheatre",
    "x": 0.342,
+   "y": 0.672
+  },
+  {
+   "username": "barbicancentre",
+   "x": 0.292,
+   "y": 0.749
+  },
+  {
+   "username": "swkplay",
+   "x": 0.406,
    "y": 0.826
   }
  ],

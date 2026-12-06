@@ -6,45 +6,40 @@
    "y": 0.287
   },
   {
-   "username": "thejazzcafe",
-   "x": 0.303,
-   "y": 0.518
-  },
-  {
-   "username": "royalalberthall",
-   "x": 0.259,
+   "username": "cadoganhall",
+   "x": 0.227,
    "y": 0.595
   }
  ],
  "3": [
   {
-   "username": "hampstead_theatre",
-   "x": 0.298,
+   "username": "donmarwarehouse",
+   "x": 0.292,
    "y": 0.287
   },
   {
-   "username": "swkplay",
-   "x": 0.368,
+   "username": "kilntheatre",
+   "x": 0.361,
    "y": 0.364
   },
   {
-   "username": "theyardtheatre",
-   "x": 0.387,
-   "y": 0.518
+   "username": "hampstead_theatre",
+   "x": 0.298,
+   "y": 0.441
   },
   {
-   "username": "orangetreetheatre",
-   "x": 0.272,
+   "username": "youngvictheatre",
+   "x": 0.246,
    "y": 0.595
   },
   {
-   "username": "barbicancentre",
-   "x": 0.387,
+   "username": "royalcourttheatre",
+   "x": 0.355,
    "y": 0.672
   },
   {
-   "username": "bushtheatre",
-   "x": 0.266,
+   "username": "swkplay",
+   "x": 0.272,
    "y": 0.749
   }
  ],
@@ -57,27 +52,27 @@
   {
    "username": "tate",
    "x": 0.25,
-   "y": 0.329
+   "y": 0.332
   },
   {
    "username": "serpentineuk",
    "x": 0.155,
-   "y": 0.423
+   "y": 0.429
   },
   {
    "username": "whitechapelgallery",
    "x": 0.25,
-   "y": 0.516
+   "y": 0.526
   },
   {
    "username": "barbicancentre",
    "x": 0.155,
-   "y": 0.588
+   "y": 0.601
   },
   {
-   "username": "thephotographersgallery",
-   "x": 0.25,
-   "y": 0.682
+   "username": "designmuseum",
+   "x": 0.155,
+   "y": 0.773
   }
  ]
 }

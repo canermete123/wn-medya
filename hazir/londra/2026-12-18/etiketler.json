@@ -6,14 +6,19 @@
    "y": 0.287
   },
   {
-   "username": "o2academybrix",
-   "x": 0.361,
+   "username": "theo2london",
+   "x": 0.322,
    "y": 0.363
   },
   {
-   "username": "bluenotelondon",
-   "x": 0.253,
+   "username": "o2academybrix",
+   "x": 0.266,
    "y": 0.44
+  },
+  {
+   "username": "bluenotelondon",
+   "x": 0.348,
+   "y": 0.516
   },
   {
    "username": "unionchapeluk",
@@ -21,14 +26,9 @@
    "y": 0.593
   },
   {
-   "username": "electricballroomcamden",
-   "x": 0.259,
-   "y": 0.746
-  },
-  {
-   "username": "100clublondon",
-   "x": 0.335,
-   "y": 0.823
+   "username": "victoriadalston",
+   "x": 0.322,
+   "y": 0.67
   }
  ],
  "3": [
@@ -38,70 +38,70 @@
    "y": 0.287
   },
   {
-   "username": "phonoxlondon",
-   "x": 0.296,
+   "username": "nighttalesldn",
+   "x": 0.329,
    "y": 0.364
   },
   {
-   "username": "fold.ldn",
-   "x": 0.188,
-   "y": 0.441
+   "username": "palaisldn",
+   "x": 0.296,
+   "y": 0.518
   },
   {
    "username": "e1ldn",
    "x": 0.27,
-   "y": 0.518
-  },
-  {
-   "username": "electricbrixtonofficial",
-   "x": 0.266,
-   "y": 0.595
-  },
-  {
-   "username": "outernetglobal",
-   "x": 0.296,
    "y": 0.672
   },
   {
-   "username": "cafeotodalston",
-   "x": 0.24,
+   "username": "phonoxlondon",
+   "x": 0.201,
    "y": 0.749
+  },
+  {
+   "username": "fold.ldn",
+   "x": 0.283,
+   "y": 0.826
   }
  ],
  "4": [
   {
    "username": "royalcourttheatre",
-   "x": 0.22,
+   "x": 0.259,
    "y": 0.287
-  },
-  {
-   "username": "kilntheatre",
-   "x": 0.361,
-   "y": 0.364
-  },
-  {
-   "username": "donmarwarehouse",
-   "x": 0.292,
-   "y": 0.441
   },
   {
    "username": "almeida_theatre",
    "x": 0.329,
-   "y": 0.518
+   "y": 0.364
+  },
+  {
+   "username": "bushtheatre",
+   "x": 0.227,
+   "y": 0.441
   },
   {
    "username": "hampstead_theatre",
-   "x": 0.298,
+   "x": 0.394,
+   "y": 0.518
+  },
+  {
+   "username": "kilntheatre",
+   "x": 0.266,
    "y": 0.595
   },
   {
-   "username": "swkplay",
-   "x": 0.368,
+   "username": "donmarwarehouse",
+   "x": 0.387,
    "y": 0.672
   },
   {
-   "username": "theyardtheatre",
-   "x": 0.387,
+   "username": "swkplay",
+   "x": 0.272,
+   "y": 0.749
+  },
+  {
+   "username": "menchocfactory",
+   "x": 0.439,
    "y": 0.826
   }
  ],

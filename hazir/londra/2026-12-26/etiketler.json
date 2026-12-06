@@ -1,41 +1,46 @@
 {
  "2": [
   {
-   "username": "villageunderground",
-   "x": 0.272,
-   "y": 0.287
-  },
-  {
    "username": "bluenotelondon",
-   "x": 0.348,
-   "y": 0.364
-  },
-  {
-   "username": "thejazzcafe",
-   "x": 0.207,
-   "y": 0.441
+   "x": 0.253,
+   "y": 0.287
   }
  ],
  "3": [
   {
-   "username": "phonoxlondon",
-   "x": 0.201,
+   "username": "kokocamden",
+   "x": 0.188,
    "y": 0.287
   },
   {
-   "username": "ministryofsoundclub",
-   "x": 0.368,
+   "username": "xoyoldn",
+   "x": 0.283,
    "y": 0.364
   },
   {
-   "username": "thejazzcafe",
-   "x": 0.207,
+   "username": "phonoxlondon",
+   "x": 0.201,
    "y": 0.441
   },
   {
    "username": "villageunderground",
    "x": 0.368,
    "y": 0.518
+  },
+  {
+   "username": "thejazzcafe",
+   "x": 0.207,
+   "y": 0.595
+  },
+  {
+   "username": "ministryofsoundclub",
+   "x": 0.368,
+   "y": 0.672
+  },
+  {
+   "username": "e1ldn",
+   "x": 0.175,
+   "y": 0.749
   }
  ],
  "4": [
@@ -45,14 +50,9 @@
    "y": 0.257
   },
   {
-   "username": "designmuseum",
+   "username": "saatchi_gallery",
    "x": 0.155,
    "y": 0.456
-  },
-  {
-   "username": "saatchi_gallery",
-   "x": 0.25,
-   "y": 0.533
   }
  ]
 }
