@@ -24,13 +24,18 @@
  "3": [
   {
    "username": "lafilmoteca_gvaivc",
-   "x": 0.542,
-   "y": 0.363
+   "x": 0.446,
+   "y": 0.44
   },
   {
    "username": "salacarmeteatre",
-   "x": 0.535,
-   "y": 0.516
+   "x": 0.44,
+   "y": 0.593
+  },
+  {
+   "username": "ivcartsesceniques",
+   "x": 0.459,
+   "y": 0.899
   }
  ],
  "4": [
@@ -68,6 +73,11 @@
    "username": "jardibotanicuv",
    "x": 0.155,
    "y": 0.795
+  },
+  {
+   "username": "centroartehortensiaherrero",
+   "x": 0.25,
+   "y": 0.87
   }
  ]
 }
