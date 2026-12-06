@@ -41,32 +41,27 @@
  "4": [
   {
    "username": "cccb_barcelona",
-   "x": 0.427,
-   "y": 0.287
-  },
-  {
-   "username": "filmotecacat",
-   "x": 0.626,
+   "x": 0.522,
    "y": 0.363
   },
   {
+   "username": "filmotecacat",
+   "x": 0.531,
+   "y": 0.44
+  },
+  {
    "username": "mercatflors",
-   "x": 0.581,
-   "y": 0.516
+   "x": 0.485,
+   "y": 0.593
   },
   {
    "username": "basilicasagradafamilia",
-   "x": 0.576,
-   "y": 0.746
-  },
-  {
-   "username": "santpaubcn",
-   "x": 0.717,
+   "x": 0.671,
    "y": 0.823
   },
   {
-   "username": "teatrelliure",
-   "x": 0.524,
+   "username": "santpaubcn",
+   "x": 0.621,
    "y": 0.899
   }
  ],
