@@ -21,12 +21,22 @@
    "y": 0.593
   },
   {
-   "username": "jimmyglassjazz",
-   "x": 0.42,
+   "username": "playclubvlc",
+   "x": 0.233,
+   "y": 0.746
+  },
+  {
+   "username": "caixaforum",
+   "x": 0.472,
    "y": 0.899
   }
  ],
  "3": [
+  {
+   "username": "easdvalencia",
+   "x": 0.44,
+   "y": 0.287
+  },
   {
    "username": "lamutantvalencia",
    "x": 0.594,
@@ -46,6 +56,11 @@
    "username": "mercadodetapineria",
    "x": 0.704,
    "y": 0.67
+  },
+  {
+   "username": "ivcartsesceniques",
+   "x": 0.555,
+   "y": 0.823
   },
   {
    "username": "rambleta",
@@ -88,6 +103,11 @@
    "username": "jardibotanicuv",
    "x": 0.155,
    "y": 0.795
+  },
+  {
+   "username": "galeriashiras",
+   "x": 0.25,
+   "y": 0.87
   }
  ]
 }

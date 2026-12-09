@@ -1,42 +1,42 @@
 {
  "2": [
   {
-   "username": "lococlubvalencia",
-   "x": 0.233,
+   "username": "16toneladas_rockclub",
+   "x": 0.427,
    "y": 0.287
   },
   {
-   "username": "16toneladas_rockclub",
-   "x": 0.522,
+   "username": "radio_city_valencia",
+   "x": 0.335,
    "y": 0.364
   },
   {
-   "username": "radio_city_valencia",
-   "x": 0.24,
+   "username": "palaciocongresosvlc",
+   "x": 0.479,
    "y": 0.441
   },
   {
-   "username": "palaciocongresosvlc",
-   "x": 0.574,
+   "username": "palaumusicavlc",
+   "x": 0.6,
    "y": 0.518
   },
   {
-   "username": "palaumusicavlc",
-   "x": 0.505,
+   "username": "rambleta",
+   "x": 0.459,
    "y": 0.595
   },
   {
-   "username": "rambleta",
-   "x": 0.555,
-   "y": 0.672
-  },
-  {
    "username": "blacknoteclub",
-   "x": 0.496,
-   "y": 0.826
+   "x": 0.401,
+   "y": 0.749
   }
  ],
  "3": [
+  {
+   "username": "feriavalencia",
+   "x": 0.582,
+   "y": 0.287
+  },
   {
    "username": "lafilmoteca_gvaivc",
    "x": 0.606,
@@ -56,6 +56,11 @@
    "username": "mercadodetapineria",
    "x": 0.704,
    "y": 0.823
+  },
+  {
+   "username": "ciudadartesciencias",
+   "x": 0.595,
+   "y": 0.899
   }
  ],
  "4": [

@@ -9,9 +9,19 @@
    "username": "spook.club",
    "x": 0.568,
    "y": 0.364
+  },
+  {
+   "username": "cluboven",
+   "x": 0.498,
+   "y": 0.441
   }
  ],
  "3": [
+  {
+   "username": "feriavalencia",
+   "x": 0.582,
+   "y": 0.287
+  },
   {
    "username": "rambleta",
    "x": 0.581,
@@ -36,6 +46,11 @@
    "username": "mercadocentralvalencia",
    "x": 0.576,
    "y": 0.749
+  },
+  {
+   "username": "ciudadartesciencias",
+   "x": 0.691,
+   "y": 0.826
   }
  ]
 }

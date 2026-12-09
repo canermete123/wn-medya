@@ -1,37 +1,42 @@
 {
  "2": [
   {
-   "username": "lococlubvalencia",
-   "x": 0.329,
-   "y": 0.363
-  },
-  {
    "username": "16toneladas_rockclub",
-   "x": 0.253,
-   "y": 0.44
+   "x": 0.348,
+   "y": 0.364
   },
   {
    "username": "spook.club",
-   "x": 0.568,
-   "y": 0.516
+   "x": 0.472,
+   "y": 0.441
   },
   {
    "username": "moonvalenciaoficial",
-   "x": 0.394,
-   "y": 0.593
+   "x": 0.49,
+   "y": 0.518
   },
   {
-   "username": "palaciocongresosvlc",
-   "x": 0.466,
-   "y": 0.746
+   "username": "cluboven",
+   "x": 0.498,
+   "y": 0.595
   },
   {
    "username": "palaumusicavlc",
    "x": 0.292,
-   "y": 0.899
+   "y": 0.749
+  },
+  {
+   "username": "blacknoteclub",
+   "x": 0.335,
+   "y": 0.826
   }
  ],
  "3": [
+  {
+   "username": "feriavalencia",
+   "x": 0.582,
+   "y": 0.287
+  },
   {
    "username": "rambleta",
    "x": 0.485,
@@ -88,6 +93,11 @@
    "username": "jardibotanicuv",
    "x": 0.155,
    "y": 0.795
+  },
+  {
+   "username": "galeriashiras",
+   "x": 0.25,
+   "y": 0.87
   }
  ]
 }
