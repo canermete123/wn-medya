@@ -37,5 +37,52 @@
    "x": 0.645,
    "y": 0.518
   }
+ ],
+ "4": [
+  {
+   "username": "macba_barcelona",
+   "x": 0.155,
+   "y": 0.257
+  },
+  {
+   "username": "lapedrera_barcelona",
+   "x": 0.25,
+   "y": 0.353
+  },
+  {
+   "username": "cccb_barcelona",
+   "x": 0.155,
+   "y": 0.427
+  },
+  {
+   "username": "fundaciomiro",
+   "x": 0.25,
+   "y": 0.501
+  },
+  {
+   "username": "fmapfre",
+   "x": 0.155,
+   "y": 0.574
+  },
+  {
+   "username": "lavirreinaci",
+   "x": 0.25,
+   "y": 0.648
+  },
+  {
+   "username": "lafabra.centredart",
+   "x": 0.155,
+   "y": 0.722
+  },
+  {
+   "username": "centredartssantamonica",
+   "x": 0.25,
+   "y": 0.796
+  },
+  {
+   "username": "fotocolectania",
+   "x": 0.155,
+   "y": 0.87
+  }
  ]
 }
