@@ -17,17 +17,12 @@
   },
   {
    "username": "cluboven",
-   "x": 0.594,
-   "y": 0.704
-  },
-  {
-   "username": "lesartsvalencia",
    "x": 0.498,
    "y": 0.781
   },
   {
-   "username": "palaumusicavlc",
-   "x": 0.6,
+   "username": "lesartsvalencia",
+   "x": 0.594,
    "y": 0.859
   }
  ],
@@ -48,19 +43,24 @@
    "y": 0.44
   },
   {
-   "username": "lafilmoteca_gvaivc",
-   "x": 0.498,
+   "username": "mercadocolonvlc",
+   "x": 0.582,
    "y": 0.593
   },
   {
+   "username": "lafilmoteca_gvaivc",
+   "x": 0.594,
+   "y": 0.67
+  },
+  {
    "username": "mercadodetapineria",
-   "x": 0.608,
-   "y": 0.746
+   "x": 0.704,
+   "y": 0.823
   },
   {
    "username": "espainestable",
-   "x": 0.581,
-   "y": 0.823
+   "x": 0.485,
+   "y": 0.899
   }
  ],
  "4": [
