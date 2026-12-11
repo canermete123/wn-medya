@@ -21,6 +21,21 @@
    "y": 0.593
   },
   {
+   "username": "teatrocalderonmadrid",
+   "x": 0.503,
+   "y": 0.67
+  },
+  {
+   "username": "tablao.torero",
+   "x": 0.485,
+   "y": 0.746
+  },
+  {
+   "username": "cafecentralmadrid",
+   "x": 0.568,
+   "y": 0.823
+  },
+  {
    "username": "intrusobar",
    "x": 0.246,
    "y": 0.899
@@ -50,6 +65,21 @@
    "y": 0.354
   },
   {
+   "username": "caixaforum",
+   "x": 0.155,
+   "y": 0.451
+  },
+  {
+   "username": "museoprado",
+   "x": 0.25,
+   "y": 0.548
+  },
+  {
+   "username": "fundacionmarch",
+   "x": 0.155,
+   "y": 0.645
+  },
+  {
    "username": "fundacioncanal",
    "x": 0.25,
    "y": 0.72
@@ -58,6 +88,11 @@
    "username": "galeriacoleccionesreales",
    "x": 0.155,
    "y": 0.795
+  },
+  {
+   "username": "centrosefaradisrael",
+   "x": 0.25,
+   "y": 0.87
   }
  ]
 }

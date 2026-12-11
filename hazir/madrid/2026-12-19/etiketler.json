@@ -43,6 +43,11 @@
  ],
  "3": [
   {
+   "username": "speckaclub",
+   "x": 0.401,
+   "y": 0.287
+  },
+  {
    "username": "thebassementclub",
    "x": 0.542,
    "y": 0.364
@@ -120,6 +125,11 @@
    "username": "mataderomadrid",
    "x": 0.155,
    "y": 0.438
+  },
+  {
+   "username": "caixaforum",
+   "x": 0.25,
+   "y": 0.529
   },
   {
    "username": "fmapfre",

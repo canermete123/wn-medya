@@ -21,6 +21,21 @@
    "y": 0.593
   },
   {
+   "username": "speckaclub",
+   "x": 0.574,
+   "y": 0.67
+  },
+  {
+   "username": "teatro_real",
+   "x": 0.459,
+   "y": 0.746
+  },
+  {
+   "username": "elcafedelaopera",
+   "x": 0.568,
+   "y": 0.823
+  },
+  {
    "username": "honkytonk_bar",
    "x": 0.401,
    "y": 0.899
@@ -45,9 +60,19 @@
    "y": 0.348
   },
   {
+   "username": "caixaforum",
+   "x": 0.155,
+   "y": 0.438
+  },
+  {
    "username": "fmapfre",
    "x": 0.25,
    "y": 0.529
+  },
+  {
+   "username": "museoprado",
+   "x": 0.155,
+   "y": 0.62
   },
   {
    "username": "museothyssen",

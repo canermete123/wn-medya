@@ -26,9 +26,19 @@
    "y": 0.67
   },
   {
+   "username": "tempoaudiophileclub",
+   "x": 0.414,
+   "y": 0.746
+  },
+  {
    "username": "cafeberlinmadrid",
    "x": 0.516,
    "y": 0.823
+  },
+  {
+   "username": "elcafedelaopera",
+   "x": 0.472,
+   "y": 0.899
   }
  ],
  "3": [
@@ -73,6 +83,11 @@
    "username": "mataderomadrid",
    "x": 0.155,
    "y": 0.438
+  },
+  {
+   "username": "caixaforum",
+   "x": 0.25,
+   "y": 0.529
   },
   {
    "username": "fmapfre",
