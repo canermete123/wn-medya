@@ -1,0 +1,73 @@
+{
+ "2": [
+  {
+   "username": "bluenotelondon",
+   "x": 0.253,
+   "y": 0.287
+  },
+  {
+   "username": "cadoganhall",
+   "x": 0.227,
+   "y": 0.595
+  }
+ ],
+ "3": [
+  {
+   "username": "donmarwarehouse",
+   "x": 0.292,
+   "y": 0.287
+  },
+  {
+   "username": "kilntheatre",
+   "x": 0.361,
+   "y": 0.364
+  },
+  {
+   "username": "hampstead_theatre",
+   "x": 0.298,
+   "y": 0.441
+  },
+  {
+   "username": "youngvictheatre",
+   "x": 0.246,
+   "y": 0.595
+  },
+  {
+   "username": "swkplay",
+   "x": 0.368,
+   "y": 0.672
+  }
+ ],
+ "4": [
+  {
+   "username": "hayward.gallery",
+   "x": 0.155,
+   "y": 0.257
+  },
+  {
+   "username": "tate",
+   "x": 0.25,
+   "y": 0.332
+  },
+  {
+   "username": "serpentineuk",
+   "x": 0.155,
+   "y": 0.429
+  },
+  {
+   "username": "whitechapelgallery",
+   "x": 0.25,
+   "y": 0.526
+  },
+  {
+   "username": "barbicancentre",
+   "x": 0.155,
+   "y": 0.601
+  },
+  {
+   "username": "designmuseum",
+   "x": 0.155,
+   "y": 0.773
+  }
+ ]
+}

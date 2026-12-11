@@ -1,0 +1,88 @@
+{
+ "2": [
+  {
+   "username": "funhousemusicbar",
+   "x": 0.407,
+   "y": 0.287
+  },
+  {
+   "username": "sirocosala",
+   "x": 0.309,
+   "y": 0.364
+  },
+  {
+   "username": "salaelsol",
+   "x": 0.246,
+   "y": 0.441
+  },
+  {
+   "username": "teatro_real",
+   "x": 0.342,
+   "y": 0.518
+  },
+  {
+   "username": "cafecentralmadrid",
+   "x": 0.472,
+   "y": 0.595
+  },
+  {
+   "username": "cafe_el_despertar",
+   "x": 0.555,
+   "y": 0.672
+  }
+ ],
+ "3": [
+  {
+   "username": "lab.theclub",
+   "x": 0.433,
+   "y": 0.287
+  },
+  {
+   "username": "elsotano_madrid",
+   "x": 0.329,
+   "y": 0.364
+  },
+  {
+   "username": "speckaclub",
+   "x": 0.214,
+   "y": 0.441
+  },
+  {
+   "username": "thebassementclub",
+   "x": 0.355,
+   "y": 0.518
+  },
+  {
+   "username": "cadavra.club",
+   "x": 0.22,
+   "y": 0.595
+  },
+  {
+   "username": "lula.theclub",
+   "x": 0.329,
+   "y": 0.672
+  },
+  {
+   "username": "clamoreslive",
+   "x": 0.322,
+   "y": 0.826
+  }
+ ],
+ "4": [
+  {
+   "username": "circoprice",
+   "x": 0.569,
+   "y": 0.287
+  },
+  {
+   "username": "naturaleza_encendida",
+   "x": 0.756,
+   "y": 0.364
+  },
+  {
+   "username": "centrocentrocibeles",
+   "x": 0.544,
+   "y": 0.441
+  }
+ ]
+}

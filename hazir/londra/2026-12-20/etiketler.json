@@ -1,0 +1,110 @@
+{
+ "2": [
+  {
+   "username": "eventimapollo",
+   "x": 0.24,
+   "y": 0.287
+  },
+  {
+   "username": "bushhallmusic",
+   "x": 0.303,
+   "y": 0.363
+  },
+  {
+   "username": "chatspalace",
+   "x": 0.227,
+   "y": 0.44
+  },
+  {
+   "username": "mothclub",
+   "x": 0.303,
+   "y": 0.516
+  },
+  {
+   "username": "bluenotelondon",
+   "x": 0.253,
+   "y": 0.593
+  },
+  {
+   "username": "kingsplacelondon",
+   "x": 0.316,
+   "y": 0.67
+  },
+  {
+   "username": "barbicancentre",
+   "x": 0.246,
+   "y": 0.746
+  },
+  {
+   "username": "kokocamden",
+   "x": 0.175,
+   "y": 0.899
+  }
+ ],
+ "3": [
+  {
+   "username": "drumsheds",
+   "x": 0.207,
+   "y": 0.287
+  },
+  {
+   "username": "fabriclondonofficial",
+   "x": 0.283,
+   "y": 0.364
+  },
+  {
+   "username": "kokocamden",
+   "x": 0.188,
+   "y": 0.441
+  },
+  {
+   "username": "cafeotodalston",
+   "x": 0.335,
+   "y": 0.518
+  }
+ ],
+ "4": [
+  {
+   "username": "menchocfactory",
+   "x": 0.305,
+   "y": 0.287
+  }
+ ],
+ "5": [
+  {
+   "username": "hayward.gallery",
+   "x": 0.155,
+   "y": 0.257
+  },
+  {
+   "username": "tate",
+   "x": 0.25,
+   "y": 0.332
+  },
+  {
+   "username": "serpentineuk",
+   "x": 0.155,
+   "y": 0.429
+  },
+  {
+   "username": "whitechapelgallery",
+   "x": 0.25,
+   "y": 0.526
+  },
+  {
+   "username": "barbicancentre",
+   "x": 0.155,
+   "y": 0.601
+  },
+  {
+   "username": "southlondongallery",
+   "x": 0.25,
+   "y": 0.698
+  },
+  {
+   "username": "thephotographersgallery",
+   "x": 0.155,
+   "y": 0.773
+  }
+ ]
+}

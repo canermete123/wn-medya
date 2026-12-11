@@ -1,0 +1,78 @@
+{
+ "2": [
+  {
+   "username": "tablao.torero",
+   "x": 0.485,
+   "y": 0.287
+  },
+  {
+   "username": "teatro_real",
+   "x": 0.555,
+   "y": 0.364
+  },
+  {
+   "username": "elcafedelaopera",
+   "x": 0.472,
+   "y": 0.441
+  },
+  {
+   "username": "intrusobar",
+   "x": 0.503,
+   "y": 0.518
+  },
+  {
+   "username": "honkytonk_bar",
+   "x": 0.401,
+   "y": 0.595
+  }
+ ],
+ "3": [
+  {
+   "username": "centrocentrocibeles",
+   "x": 0.544,
+   "y": 0.595
+  }
+ ],
+ "4": [
+  {
+   "username": "lacasaencendida",
+   "x": 0.155,
+   "y": 0.257
+  },
+  {
+   "username": "mataderomadrid",
+   "x": 0.25,
+   "y": 0.348
+  },
+  {
+   "username": "caixaforum",
+   "x": 0.155,
+   "y": 0.438
+  },
+  {
+   "username": "fmapfre",
+   "x": 0.25,
+   "y": 0.529
+  },
+  {
+   "username": "museoprado",
+   "x": 0.155,
+   "y": 0.62
+  },
+  {
+   "username": "museothyssen",
+   "x": 0.25,
+   "y": 0.71
+  },
+  {
+   "username": "contemporaneacondeduque",
+   "x": 0.155,
+   "y": 0.801
+  },
+  {
+   "username": "maccondeduque",
+   "x": 0.25,
+   "y": 0.87
+  }
+ ]
+}
