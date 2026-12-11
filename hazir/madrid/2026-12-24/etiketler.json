@@ -1,36 +1,38 @@
 {
  "2": [
   {
-   "username": "honkytonk_bar",
-   "x": 0.401,
-   "y": 0.287
+   "username": "intrusobar",
+   "x": 0.503,
+   "y": 0.518
   },
   {
-   "username": "intrusobar",
-   "x": 0.407,
-   "y": 0.441
+   "username": "honkytonk_bar",
+   "x": 0.401,
+   "y": 0.595
+  }
+ ],
+ "3": [
+  {
+   "username": "centrocentrocibeles",
+   "x": 0.544,
+   "y": 0.595
   }
  ],
  "4": [
   {
-   "username": "museoreinasofia",
+   "username": "lacasaencendida",
    "x": 0.155,
    "y": 0.257
   },
   {
-   "username": "lacasaencendida",
+   "username": "mataderomadrid",
    "x": 0.25,
    "y": 0.348
   },
   {
-   "username": "mataderomadrid",
-   "x": 0.155,
-   "y": 0.438
-  },
-  {
    "username": "fmapfre",
-   "x": 0.155,
-   "y": 0.62
+   "x": 0.25,
+   "y": 0.529
   },
   {
    "username": "museothyssen",
